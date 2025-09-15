@@ -6,12 +6,12 @@ from sklearn.metrics import confusion_matrix, classification_report
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-# Load the Iris dataset
+
 iris = load_iris()
 X = iris.data
 y = iris.target
 
-# Convert to DataFrame for ease of use
+
 data = pd.DataFrame(X, columns=iris.feature_names)
 data['target'] = y
 
@@ -29,16 +29,12 @@ y_pred = model.predict(X_test)
 print(confusion_matrix(y_test, y_pred))
 print(classification_report(y_test, y_pred))
 
-# Visualization
+
 sns.heatmap(confusion_matrix(y_test, y_pred), annot=True, cmap='Blues')
 plt.title('Confusion Matrix')
 plt.xlabel('Predicted')
 plt.ylabel('Actual')
 plt.show()
-# -*- coding: utf-8 -*-
-"""
-Spyder Editor
 
-This is a temporary script file.
-"""
+
 
